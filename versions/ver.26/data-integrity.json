@@ -273,8 +273,8 @@
     }
   },
   "publicArtifact": {
-    "bytes": 8602903,
-    "sha256": "538da7d57acb2e5b1d60bfb73a367d56cbfb746023e5fb3ebe53e7163b9e42ec"
+    "bytes": 8603351,
+    "sha256": "7854621511cf48e34fc234c1101e42550dd9e483f23a4582ae32b388fe96fc9d"
   },
   "worker": {
     "bytes": 1133660,
